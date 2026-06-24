@@ -22,7 +22,10 @@ export function Footer() {
           >
             LinkedIn
           </Link>
-          <Link href={siteConfig.links.resume} target="_blank" rel="noreferrer">
+          <Link
+            href={siteConfig.links.resume}
+            download="nahid-faraji-resume.pdf"
+          >
             Resume
           </Link>
         </div>

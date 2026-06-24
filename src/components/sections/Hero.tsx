@@ -29,8 +29,7 @@ export function Hero() {
             </Link>
             <Link
               href={siteConfig.links.resume}
-              target="_blank"
-              rel="noreferrer"
+              download="nahid-faraji-resume.pdf"
               className="inline-flex h-12 items-center justify-center rounded-full border border-border px-6 text-sm font-medium transition-colors hover:bg-surface"
             >
               Download resume

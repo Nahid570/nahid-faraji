@@ -7,6 +7,7 @@ type ContactLinkItem = {
   href: string;
   text: string;
   external: boolean;
+  download?: string;
   icon: ReactNode;
 };
 
@@ -75,8 +76,9 @@ const contactLinks: ContactLinkItem[] = [
   {
     label: "Resume",
     href: siteConfig.links.resume,
-    text: "Download PDF",
-    external: true,
+    text: "Download nahid-faraji-resume.pdf",
+    external: false,
+    download: "nahid-faraji-resume.pdf",
     icon: <ResumeIcon />,
   },
 ];
@@ -101,6 +103,7 @@ export function ContactLinks() {
               href={link.href}
               target={link.external ? "_blank" : undefined}
               rel={link.external ? "noreferrer" : undefined}
+              download={link.download}
               className="group flex items-center gap-4 rounded-xl border border-border bg-background/50 p-4 transition-all duration-200 hover:border-accent/40 hover:bg-background"
             >
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-surface text-accent transition-colors group-hover:border-accent/30 group-hover:bg-accent/10">

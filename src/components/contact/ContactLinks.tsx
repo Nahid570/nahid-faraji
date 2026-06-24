@@ -85,7 +85,7 @@ const contactLinks: ContactLinkItem[] = [
 
 export function ContactLinks() {
   return (
-    <div className="rounded-2xl border border-border bg-surface p-6 sm:p-8">
+    <div className="min-w-0 rounded-2xl border border-border bg-surface p-6 sm:p-8">
       <div className="flex items-start justify-between gap-4">
         <div>
           <h2 className="text-lg font-semibold tracking-tight">Direct links</h2>
@@ -104,7 +104,7 @@ export function ContactLinks() {
               target={link.external ? "_blank" : undefined}
               rel={link.external ? "noreferrer" : undefined}
               download={link.download}
-              className="group flex items-center gap-4 rounded-xl border border-border bg-background/50 p-4 transition-all duration-200 hover:border-accent/40 hover:bg-background"
+              className="group flex min-w-0 items-center gap-4 rounded-xl border border-border bg-background/50 p-4 transition-all duration-200 hover:border-accent/40 hover:bg-background"
             >
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-surface text-accent transition-colors group-hover:border-accent/30 group-hover:bg-accent/10">
                 {link.icon}
@@ -117,7 +117,7 @@ export function ContactLinks() {
                 </span>
               </span>
 
-              <span className="text-muted transition-all duration-200 group-hover:translate-x-0.5 group-hover:text-accent">
+              <span className="shrink-0 text-muted transition-all duration-200 group-hover:translate-x-0.5 group-hover:text-accent">
                 <ArrowIcon />
               </span>
             </Link>
@@ -125,7 +125,7 @@ export function ContactLinks() {
         ))}
       </ul>
 
-      <p className="mt-6 border-t border-border pt-5 text-sm leading-6 text-muted">
+      <p className="mt-6 wrap-break-word border-t border-border pt-5 text-sm leading-6 text-muted">
         <span className="font-medium text-foreground">{siteConfig.location}</span>
         <br />
         {siteConfig.remoteAvailability}

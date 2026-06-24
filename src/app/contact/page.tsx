@@ -18,10 +18,10 @@ export default function ContactPage() {
         description={`Open to remote full-time and contract roles. ${siteConfig.remoteAvailability}`}
       />
 
-      <div className="grid gap-8 lg:grid-cols-2 lg:gap-10">
+      <div className="grid min-w-0 gap-8 lg:grid-cols-2 lg:gap-10">
         <ContactLinks />
 
-        <div className="rounded-2xl border border-border bg-surface p-6 sm:p-8">
+        <div className="min-w-0 rounded-2xl border border-border bg-surface p-6 sm:p-8">
           <h2 className="text-lg font-semibold tracking-tight">Send a message</h2>
           <p className="mt-1 text-sm text-muted">
             Prefer a quick note? Fill out the form and it&apos;ll land in my inbox.
